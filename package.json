@@ -1,0 +1,18 @@
+{
+  "type": "module",
+  "scripts": {
+    "test": "CLICKER_PATH=./node_modules/@vibium/darwin-arm64/bin/clicker vitest run",
+    "test:ui": "CLICKER_PATH=./node_modules/@vibium/darwin-arm64/bin/clicker vitest --ui",
+    "test:watch": "CLICKER_PATH=./node_modules/@vibium/darwin-arm64/bin/clicker vitest"
+  },
+  "dependencies": {
+    "@vibium/darwin-arm64": "^0.1.2",
+    "vibium": "^0.1.2"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.3",
+    "@vitest/ui": "^4.0.16",
+    "tsx": "^4.21.0",
+    "vitest": "^4.0.16"
+  }
+}
