@@ -99,7 +99,7 @@ npm test
 CLICKER_PATH="./node_modules/@vibium/darwin-arm64/bin/clicker" npx tsx tests/test.ts
 ```
 
-**❌ This will NOT work:**
+** This will NOT work:**
 ```bash
 npx tsx tests/test.ts  # This fails due to folder name with space
 ```
@@ -172,7 +172,7 @@ Ensure `"type": "module"` is present in package.json.
 December 23, 2025
 
 ## Status
-✅ **Script is fully functional and tested successfully**
+ **Script is fully functional and tested successfully**
 - Screenshot created: `screenshot.png` (79KB)
 - No errors or warnings
 
@@ -184,13 +184,13 @@ December 23, 2025
 
 The project now includes a complete testing framework with:
 
-✅ **4 Test Cases:**
+ **4 Test Cases:**
 1. Navigate to registration page
 2. Fill registration form
 3. Accept privacy policy
 4. Submit form
 
-✅ **Features:**
+ **Features:**
 - Proper assertions with `expect()`
 - HTML test reports
 - Screenshots before/after submission
