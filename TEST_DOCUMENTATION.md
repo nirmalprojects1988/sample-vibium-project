@@ -201,4 +201,4 @@ Then open the UI in your browser to see detailed failure information.
 December 23, 2025
 
 ## Status
-✅ **All tests passing with full reporting!**
+ **All tests passing with full reporting!**
